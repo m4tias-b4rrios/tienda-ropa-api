@@ -1,0 +1,12 @@
+# Entorno virtual (se crea en cada computador)
+env/
+
+# Base de datos local (en Render se usa PostgreSQL)
+db.sqlite3
+
+# Archivos compilados de Python
+__pycache__/
+*.pyc
+
+# Archivo del sistema de macOS
+.DS_Store

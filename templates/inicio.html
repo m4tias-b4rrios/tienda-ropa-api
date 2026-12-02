@@ -1,0 +1,35 @@
+{% extends 'base.html' %}
+
+{% block title %}Inicio{% endblock %}
+
+{% block content %}
+<h1>{{ titulo }}</h1>
+<p>{{ mensaje }}</p>
+
+<div class="row mt-4">
+    <div class="col-md-4">
+        <div class="card text-center mb-3">
+            <div class="card-body">
+                <h5 class="card-title">Categorias</h5>
+                <p class="fs-2">{{ total_categorias }}</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card text-center mb-3">
+            <div class="card-body">
+                <h5 class="card-title">Productos</h5>
+                <p class="fs-2">{{ total_productos }}</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card text-center mb-3">
+            <div class="card-body">
+                <h5 class="card-title">Ventas</h5>
+                <p class="fs-2">{{ total_ventas }}</p>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
